@@ -1,5 +1,9 @@
 > [Wiki](Home) ▸ [[Packets]] ▸ **Server Packets**
 
+Packets the server sends to the client, and thus packets the server needs to simulate.  
+Lengths that begin with a "→" denote to add the length of the last field to the offset.  
+This is necessary for variable length fields. 
+
 ## 0x11 - 0x1 "Login Response Packet"
 ### Packet Structure
 |Position|Field|Type|Notes|
