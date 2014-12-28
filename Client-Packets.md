@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[Packets]] ▸ **Client Packets**
+
 ## Packet Structure
 |Position|Field|Type|Notes|
 |-----|---|---|---|
