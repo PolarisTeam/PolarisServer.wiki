@@ -1,8 +1,7 @@
 [[images/logo.png]]
 
 ## What is Polaris Private Server ?
-`Polaris Private Server` is an open source game private server for the Japanese MMORPG Phantasy Star Online 2.  
-It is currently work-in-progress alpha and is not yet recommended for production use.
+`Polaris Private Server` is an open source game private server for the Japanese MMORPG Phantasy Star Online 2. It is currently work-in-progress alpha and is not yet recommended for production use.
 
 ## Getting Started
 ### Documentation
