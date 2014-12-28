@@ -1,6 +1,8 @@
 > [Wiki](Home) ▸ [[Packets]] ▸ **Client Packets**
 
-## Packet Structure
+## 0x11 - 0x2D "Hardware Specifications"
+
+### Packet Structure
 |Position|Field|Type|Notes|
 |-----|---|---|---|
 |0x0| Packet Header|Packet Header|Possible flags: 0x0 and 0x0|
